@@ -1,141 +1,112 @@
 # Input Arguments
 
--seed
+-seed<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Seeds all of the random number generation. Keep this constant to replicate results.<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Default = 5431
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Default = 5431
+-c<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Number of columns in the simulation space.<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Default = 300
 
--c
+-r<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Number of rows in the simulation space.<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Default = 300
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Default = 300
+-moviedir<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Replaces the default directory location for where the image files are stored.<br>
 
--r
+-datafile<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Replaces the default output file name.<br>
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Default = 300
+-name<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Required. Gives a common name to all output files, which are then distinguished by extension.<br>
 
--moviedir
+-movie_period<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Sets the frequency at which a new image file is generated.<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Default = 20
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Default =
+-data_period<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Sets the frequency at which the world state is printed to the output file.<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Default = 100
 
--datafile
+-display<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Default =
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Default =
+-season<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Number of timesteps in a season.<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Default = 2500
 
--name
+-breakpoint_inflow<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Default =
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Default =
+-spore_fraction<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Default =
 
--movie_period
+-maxtime<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Default = 2147483647
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Default =
+-init_genome<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Default =
 
--data_period
+-max_ab_prod_per_unit_time<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Default =
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Default =
+-beta_antib_tradeoff<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Default =
 
--display
+-antib_with_bitstring<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Default =
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Default =
+-antib_bitstring_length<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Default =
 
--season
+-prob_mut_antibtype_perbit<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Default =
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Default =
+-par_all_vs_all_competition<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Default =
 
--breakpoint_inflow
+-prob_noABspores_fromouterspace<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Default =
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Default =
+-mix_between_seasons<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Default =
 
--spore_fraction
+-breakpoint_mut_type<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Default =
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Default =
+-beta_birthrate<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Default =
 
--maxtime
+-const_tot_ab_mut<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Default =
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Default =
+-prob_mut_antibtype_tot<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Default =
 
--init_genome
+-nr_Hgenes_to_stay_alive<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Default =
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Default =
+-which_regulation<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Default =
 
--max_ab_prod_per_unit_time
+-input<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Default =
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Default =
+-ddrate<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Default =
 
--beta_antib_tradeoff
+-scramble_genome_btwn_seasons<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Default =
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Default =
+-perfectmix<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Default =
 
--antib_with_bitstring
+-breakprob<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Default =
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Default =
+-constABprod<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Default =
 
--antib_bitstring_length
-
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Default =
-
--prob_mut_antibtype_perbit
-
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Default =
-
--par_all_vs_all_competition
-
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Default =
-
--prob_noABspores_fromouterspace
-
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Default =
-
--mix_between_seasons
-
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Default =
-
--breakpoint_mut_type
-
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Default =
-
--beta_birthrate
-
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Default =
-
--const_tot_ab_mut
-
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Default =
-
--prob_mut_antibtype_tot
-
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Default =
-
--nr_Hgenes_to_stay_alive
-
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Default =
-
--which_regulation
-
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Default =
-
--input
-
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Default =
-
--ddrate
-
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Default =
-
--scramble_genome_btwn_seasons
-
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Default =
-
--perfectmix
-
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Default =
-
--breakprob
-
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Default =
-
--constABprod
-
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Default =
-
--scaling_factor_max_ab_prod_per_unit_time
-
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Default =
+-scaling_factor_max_ab_prod_per_unit_time<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Default =
