@@ -106,7 +106,7 @@
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Default =
 
 -constABprod<br>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Default =
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Default = 0
 
 -scaling_factor_max_ab_prod_per_unit_time<br>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Default =
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Default = 1 (changed to 0.1 in removeAbReg branch)
