@@ -1,5 +1,5 @@
 If you wish to generate a colony genome distribution chart like the one shown below, follow the instructions  on this page.
-
+![Colizzi et al 2021, Figure 3 (https://doi.org/10.1101/2021.06.04.447040)](https://github.com/SeanCThompson/streptoExt/blob/main/images/Colizzi_fig3.PNG)
 
 
 choose a genome that you expect can found a colony 
