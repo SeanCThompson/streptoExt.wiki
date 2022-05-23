@@ -1,3 +1,12 @@
+# Building the model
+
+Installing the custom CASH libraries: TODO
+
+Run 'make strepo'.
+
+# Run the model
+
+
 # Input Arguments
 
 -seed<br>
