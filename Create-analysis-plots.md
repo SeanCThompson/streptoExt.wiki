@@ -15,3 +15,4 @@ N.B. The 'strepto_oneseason_lotsadata.c' has been depreciated. The additional ve
 
 # Evolutionary dynamics and division of labor
 TODO
+Figure 2 from Colizzi et al 2021 (https://doi.org/10.1101/2021.06.04.447040)
