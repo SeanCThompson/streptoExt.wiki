@@ -11,6 +11,9 @@ If you wish to generate a colony genome distribution chart like the one shown be
 
 It is useful to set all mutation rates to zero when running strepto_oneseason_lotsadata, except for the breaking of the fragile sites - so that you don't get further evolution happening.
 
+Example command: ./strepto -v 1 -name verbose_test -maxtime 2000 -init_genome ABFAAAFAAFABABFABFFFAAAAAFFFBABBFBAABAAABAAFFFFAAFABAA 33852,33852,11582,9534,56669,17726,56665,34364,52668,56669,11551,27935,37948,34219,36284,56653,36348,37948,25918,37948,56657,44319,56645,37950,36348,25910,54605, 0.073872 0.475539
+
+
 N.B. The 'strepto_oneseason_lotsadata.c' has been depreciated. The additional verbose logging has been included in the 'strepto.c' file, set the -v flag to 1.
 
 # Evolutionary dynamics and division of labor
