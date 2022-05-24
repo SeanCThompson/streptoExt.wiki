@@ -21,6 +21,10 @@ Run 'make strepo'.
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Number of rows in the simulation space.<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Default = 300
 
+-v<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Set this to 1 to log all events in a separate file. N.B. it is recommended that this only be used with a simulation that lasts a single season.<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Default = 0
+
 -moviedir<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Replaces the default directory location for where the image files are stored.<br>
 
