@@ -50,7 +50,8 @@ Run 'make strepo'.
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Default = 2500
 
 -breakpoint_inflow<br>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Default =
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Probability that a breakpoint is inserted upon mutation. Set to 0 to remove breakpoints from a simulation run.
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Default = 0.01
 
 -spore_fraction<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Default =
