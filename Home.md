@@ -2,7 +2,7 @@
 
 [[Running the model]]
 
-[[Generate colony genome distribution]]
+[[Create analysis plots]]
 
 [[Analysis scripts]]
 
