@@ -5,7 +5,29 @@ Installing the custom CASH libraries: TODO
 Run 'make strepo'.
 
 # Run the model
+To simply run the model with default parameters, run the following command:<br>
+`./strepto`<br>
 
+However, it is highly recommended to specify the name of the simulation that you're running:<br>
+`./strepto -name my_simulation_run`<br>
+This will produce an output data file called data_my_simulation_run.txt and a directory called movie_my_simulation_run.<br>
+
+The model will run each time with a default seed and with the default parameters so it is important to explore these parameters when working with this model otherwise every simulation will produce the exact same result.
+
+## Alternative initialization modes
+### Initialise from an input file
+The simulation can be partially restarted from some previous state using the -input argument. This requires that the last frame of a simulation data text file be extracted then supplied to the model. The following code gives an example:<br>
+```
+./strepto -name example # Run the model until it terminates for some reason
+tail -n 90000 data_example.txt > last_frame_example.txt # Generate the last frame of the output file. In this case 300 x 300 requires 90000 lines
+./strepto -name example_continued -input last_frame_example.txt
+```
+
+It is important to note that the antibiotics are not placed in the world when re-initialising from an input, only the cells (along with their genomes and regulation parameters).
+
+### Initialise from a single genome
+
+### Initialise a special test case
 
 # Input Arguments
 
